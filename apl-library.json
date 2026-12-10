@@ -3,7 +3,7 @@
  "package": "spicelab",
  "version": "1.0.0",
  "title": "مكتبة spicelab للغة APL",
- "description": "مكتبة spicelab للغة APL. كلمات عربية للغة APL تلف حزمة spicelab.",
+ "description": "تشغيل محاكاة الدوائر وتحليلها بأسماء عربية: المسوحات ومونتي كارلو.",
  "entry": "spicelab_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
